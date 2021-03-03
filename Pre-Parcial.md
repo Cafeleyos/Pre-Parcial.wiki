@@ -1,7 +1,9 @@
+A continuación se muestran todos los diagramas y respuestas requeridas en el pre-parcial
+
 ### Diagrama de clases 
 
 
-![POOB-TEST-FIRST-MASTER-TRAINING](https://user-images.githubusercontent.com/72894018/109602392-0636ec80-7aee-11eb-9890-734ac17748a7.png)
+![POOB-TEST-FIRST-MASTER-TRAINING](https://user-images.githubusercontent.com/72894018/109751485-8f145d80-7bac-11eb-82d4-0c79ff6622cf.png)
 
 
 ***
