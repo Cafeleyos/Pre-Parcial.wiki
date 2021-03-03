@@ -13,7 +13,7 @@
 ### Diagrama de secuencia:
 
 
-![Diagrama de secuencia pre-parcial](https://user-images.githubusercontent.com/72894018/109732702-a8f17880-7b8b-11eb-80c1-8be69e3d54a8.png)
+![Diagrama de secuencia pre-parcial](https://user-images.githubusercontent.com/72894018/109750978-7b1c2c00-7bab-11eb-851e-f41ff5929324.png)
 
 
 ***
