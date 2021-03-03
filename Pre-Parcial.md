@@ -13,4 +13,4 @@
 ### Diagrama de secuencia:
 
 
-![Diagrama de secuencia pre-parcial](https://user-images.githubusercontent.com/72894018/109731421-3a132000-7b89-11eb-99a0-17cbc90e9e5b.png)
+![Diagrama de secuencia pre-parcial](https://user-images.githubusercontent.com/72894018/109732702-a8f17880-7b8b-11eb-80c1-8be69e3d54a8.png)
