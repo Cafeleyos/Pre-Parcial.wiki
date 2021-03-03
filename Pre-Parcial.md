@@ -54,10 +54,15 @@ public void println_character(char x)
 
 Esto, saturaría el Código y podría generar confusiones. Es por esto que es beneficioso.
 
+### ¿Cuáles son las 5 etapas del proceso de desarrollo de software vistas en clase? ¿Cuál es el propósito de cada una de ellas?
+**Fases para el desarrollo de una aplicación software:**
 
-## Fases para el desarrollo de una aplicación software:
-1.	Requisitos: En esta etapa es donde se conoce que es lo que necesita el cliente, que espera del programa, en cuanto tiempo lo necesita, etc.
-1.	Análisis: se procede a considerar que es lo que se necesita construir para cumplir con los requerimientos brindados.
-1.	Diseño: en este apartado se comienza a diagramar el programa considerando de que forma se va a realizar.
-1.	Construcción: en este se genera el programa teniendo en cuenta el diseño planteado.
-1.	Pruebas: finalmente, esta fase tiene como objetivo inspeccionar el programa realizado para mejorar y corregir con ánimos de cumplir con los requerimientos propuestos de manera eficiente y eficaz.
+1. **Requisitos**: En esta etapa es donde se conoce que es lo que necesita el cliente, que espera del programa, en cuanto tiempo lo necesita, etc.
+
+1. **Análisis**: se procede a considerar que es lo que se necesita construir para cumplir con los requerimientos brindados.
+
+1. **Diseño**: en este apartado se comienza a diagramar el programa para llegar al punto que considera cómo se va a realizar. 
+
+1. **Construcción**: en este se genera el programa teniendo en cuenta el diseño planteado.
+
+1. **Pruebas**: finalmente, esta fase tiene como objetivo inspeccionar el programa realizado para mejorar y corregir con ánimos de cumplir con los requerimientos propuestos de manera eficiente y eficaz. 
