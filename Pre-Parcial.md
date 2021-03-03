@@ -14,3 +14,50 @@
 
 
 ![Diagrama de secuencia pre-parcial](https://user-images.githubusercontent.com/72894018/109732702-a8f17880-7b8b-11eb-80c1-8be69e3d54a8.png)
+
+
+***
+
+### Conceptos
+
+## ¿Qué es la sobrecarga de métodos?, ¿Cuándo es útil o apropiado realizar una sobrecarga de un método y cuáles son sus beneficios?
+
+
+
+La sobrecarga de métodos es la creación de varios de estos con el mismo nombre pero con diferentes parámetros. Esto es útil debido a que me permite realizar acciones diferentes que pueden estar relacionadas sin necesidad de crear diferentes nombres.
+Por ejemplo. Deseo crear un método para imprimir un valor:
+
+
+public void println()
+
+public void println(boolean x)
+
+
+public void println(char x)
+
+
+public void println(char[] x)
+
+
+public void println(double x)
+
+
+Si no se pudiera sobrecargar, tendríamos algo como esto. 
+
+public void println_lineaVacia()
+
+
+public void println_boolean(boolean x)
+
+
+public void println_character(char x)
+
+Esto, saturaría el Código y podría generar confusiones. Es por esto que es beneficioso.
+
+
+## Fases para el desarrollo de una aplicación software:
+1.	Requisitos: En esta etapa es donde se conoce que es lo que necesita el cliente, que espera del programa, en cuanto tiempo lo necesita, etc.
+1.	Análisis: se procede a considerar que es lo que se necesita construir para cumplir con los requerimientos brindados.
+1.	Diseño: en este apartado se comienza a diagramar el programa considerando de que forma se va a realizar.
+1.	Construcción: en este se genera el programa teniendo en cuenta el diseño planteado.
+1.	Pruebas: finalmente, esta fase tiene como objetivo inspeccionar el programa realizado para mejorar y corregir con ánimos de cumplir con los requerimientos propuestos de manera eficiente y eficaz.
